@@ -1,0 +1,12 @@
+api: 4
+id: sakura.desktop
+name: Sakura 桌面
+author: Sakura
+description: 让当前角色在 Windows 桌面上操作应用，随时可以接管。
+version: 0.1.0
+entry: plugin:SakuraDesktopPlugin
+enabled: false
+priority: 46
+provides: []
+requires: [sakura.host.tools, sakura.host.settings, sakura.host.artifacts, sakura.host.character, sakura.host.logging]
+presentation: {kind: extension, category: tools, icon: monitor}

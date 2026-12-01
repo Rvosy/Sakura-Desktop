@@ -1,0 +1,1 @@
+terminator-py==0.15.19; sys_platform == 'win32'
